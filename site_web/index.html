@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestão para estéticas automotivas e lava-jatos: o pátio na palma da mão</title>
+  <meta name="description" content="Sistema para estéticas automotivas e lava-jatos. Registre cada carro pelo celular, acompanhe o prazo de entrega e veja quanto a loja ganhou no mês.">
+  <meta name="theme-color" content="#F4F3EF">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r="1"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M10.27 21a2 2 0 0 0 3.46 0"/><path d="M3.26 15.33A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.67C19.41 13.96 18 12.5 18 8A6 6 0 0 0 6 8c0 4.5-1.41 5.96-2.74 7.33"/></symbol>
+</svg>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <nav aria-label="Seções">
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#recursos">Recursos</a>
+    <a href="#paineis">Painéis</a>
+    <a href="#equipe">Equipe</a>
+  </nav>
+  <a class="btn btn-pilula" href="https://wa.me/5587988128132" target="_blank" rel="noopener">Conversar no WhatsApp</a>
+</header>
+
+<main id="conteudo">
+
+  <section class="hero">
+    <div class="hero-topo" data-anima>
+      <h1>Pátio<br>no controle</h1>
+      <div class="hero-lado">
+        <p>Um sistema para estéticas automotivas e lava-jatos. Você registra cada carro pelo celular quando ele chega, acompanha o prazo de entrega e, no fim do dia, sabe quanto entrou no caixa. Ele já está em uso todos os dias numa estética automotiva com duas lojas.</p>
+        <a class="btn btn-azul hero-whats" href="https://wa.me/5587988128132" target="_blank" rel="noopener">Conversar no WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="palco" aria-hidden="true" data-anima>
+      <div class="flutua flutua-esq">
+        <div class="flutua-carro">
+          <div><p class="flutua-tit">T-Cross</p><p class="sub">Lavagem completa e cera</p></div>
+          <span class="placa-br" aria-label="Placa SAM5H28"><i></i>SAM5H28</span>
+        </div>
+        <div class="linha"><span>Valor original</span><b class="mono">R$ 105,00</b></div>
+        <div class="linha"><span>Valor cobrado</span><b class="mono">R$ 95,00</b></div>
+        <p class="desconto">Desconto de 9,5% (R$ 10,00)</p>
+      </div>
+
+      <div class="celular">
+        <img class="print" src="print-sistema.png" alt="Tela do pátio no sistema, com os carros em andamento e o prazo de cada um">
+        <img class="moldura" src="celular-mockup.png" alt="">
+      </div>
+
+      <div class="flutua flutua-dir">
+        <p class="flutua-tit"><svg class="i"><use href="#i-bell"/></svg>Aviso para o dono</p>
+        <p><b>Produto acabou:</b> shampoo automotivo</p>
+        <p class="sub">Loja 2, agora mesmo</p>
+      </div>
+    </div>
+
+    <div class="numeros" data-anima>
+      <div><b>Menos de 30 segundos</b><span>para registrar um carro novo</span></div>
+      <div><b>Uma ou várias lojas</b><span>com os números separados ou somados</span></div>
+      <div><b>Em uso de verdade</b><span>a equipe registra os carros nele todo dia</span></div>
+    </div>
+  </section>
+
+  <section class="escuro" id="como-funciona">
+    <div class="wrap">
+      <h2>Do portão <br class="so-celular">à entrega</h2>
+      <p class="lead">São quatro passos, com botões grandes e pouca digitação, pensados para quem está de pé no pátio com o celular numa mão.</p>
+
+      <ol class="passos">
+        <li>
+          <span class="passo-n">1</span>
+          <h3>O carro chegou</h3>
+          <p>Digite o modelo, a placa se quiser, e toque nos serviços. O preço já aparece calculado pelo porte do veículo.</p>
+        </li>
+        <li>
+          <span class="passo-n">2</span>
+          <h3>Prazo combinado</h3>
+          <p>O sistema sugere a hora de entrega pelos serviços escolhidos. Você confirma ou ajusta e o cliente sabe quando volta.</p>
+        </li>
+        <li>
+          <span class="passo-n">3</span>
+          <h3>Pátio à vista</h3>
+          <p>Os carros em andamento ficam numa lista, do mais urgente ao mais tranquilo. Quando um passa do prazo, o cartão fica vermelho e mostra há quanto tempo está atrasado.</p>
+        </li>
+        <li>
+          <span class="passo-n">4</span>
+          <h3>Entregue e pago</h3>
+          <p>Marque como concluído e registre o pagamento em dinheiro, PIX, débito ou crédito. Se o cliente pagar de mais de um jeito, dá para dividir.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="claro" id="recursos">
+    <div class="wrap">
+      <h2>Uma tela para cada<br>tarefa do dia</h2>
+      <p class="lead">Preços, descontos, produtos, máquinas e despesas ficam no mesmo app em que você registra os carros.</p>
+
+      <div class="grade">
+        <article class="recurso">
+          <svg class="i"><use href="#i-tag"/></svg>
+          <h3>Tabela de preços única</h3>
+          <p>Preço fixo ou por porte (pequeno, médio, grande, utilitário). Quando um preço muda, a mudança vale na hora em todas as lojas, e os atendimentos antigos continuam com o valor da época.</p>
+        </article>
+        <article class="recurso">
+          <svg class="i"><use href="#i-receipt"/></svg>
+          <h3>Desconto sem conta de cabeça</h3>
+          <p>Digite quanto vai cobrar e o sistema mostra na hora quanto de desconto isso dá, em reais e em porcentagem.</p>
+        </article>
+        <article class="recurso">
+          <svg class="i"><use href="#i-box"/></svg>
+          <h3>"O produto acabou"</h3>
+          <p>Qualquer pessoa da equipe avisa em dois toques. O dono recebe o aviso no app e, ao lançar a compra, o aviso se fecha sozinho.</p>
+        </article>
+        <article class="recurso">
+          <svg class="i"><use href="#i-wrench"/></svg>
+          <h3>Máquinas em dia</h3>
+          <p>Avalie a lavadora ou o aspirador como funcionando, com problema ou parada. Se houver problema, o dono recebe um aviso, e cada máquina guarda o próprio histórico.</p>
+        </article>
+        <article class="recurso">
+          <svg class="i"><use href="#i-wallet"/></svg>
+          <h3>Despesas organizadas</h3>
+          <p>Lance aluguel, água, luz, produtos e manutenção. No começo do mês, um botão copia as despesas fixas do mês anterior para você só conferir.</p>
+        </article>
+        <article class="recurso">
+          <svg class="i"><use href="#i-history"/></svg>
+          <h3>Tudo fica registrado</h3>
+          <p>Atendimento cancelado pede o motivo e continua no histórico. Toda alteração registra quem mudou, quando e o que era antes.</p>
+        </article>
+        <article class="recurso">
+          <svg class="i"><use href="#i-sun"/></svg>
+          <h3>Legível no sol</h3>
+          <p>Tema escuro para o dia a dia e um tema claro, o "Sol", para ler a tela no pátio sob sol forte.</p>
+        </article>
+        <article class="recurso">
+          <svg class="i"><use href="#i-phone"/></svg>
+          <h3>Vira app no celular</h3>
+          <p>Instale pelo navegador e o ícone aparece na tela inicial. As atualizações chegam sozinhas, sem passar por loja de aplicativos.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="paineis" id="paineis">
+    <div class="wrap paineis-grid">
+      <div>
+        <h2>Quanto entrou.<br>Quanto saiu.<br>Quanto sobrou</h2>
+        <p class="lead">São dois painéis, e os dois se atualizam sozinhos. Dá para ver cada loja separada ou todas somadas, sem montar planilha.</p>
+        <dl class="paineis-lista">
+          <div><dt>Financeiro</dt><dd>Faturamento, ticket médio, descontos dados, despesas por categoria e o resultado do período.</dd></div>
+          <div><dt>Eficiência</dt><dd>Quantos carros saíram no prazo, quanto os atrasados passaram da hora e quais serviços mais atrasam.</dd></div>
+        </dl>
+        <p class="paineis-nota">Os dois comparam cada número com o período anterior e exportam vendas e despesas em planilha para a contabilidade.</p>
+      </div>
+
+      <figure class="painel" aria-label="Exemplo do painel financeiro com valores ilustrativos">
+        <div class="painel-topo">
+          <span>Painel financeiro, este mês</span>
+          <span class="chip-loja">Todas as lojas</span>
+        </div>
+        <div class="kpis">
+          <div class="kpi kpi-grande">
+            <span>Faturamento</span>
+            <b class="mono">R$ 18.420<small>,00</small></b>
+            <em class="sobe">↑ 12,5% vs mês anterior</em>
+          </div>
+          <div class="kpi"><span>Atendimentos</span><b class="mono">214</b></div>
+          <div class="kpi"><span>Ticket médio</span><b class="mono">R$ 86,07</b></div>
+          <div class="kpi"><span>No prazo</span><b class="mono">91%</b></div>
+        </div>
+        <div class="grafico">
+          <p>Faturamento nos últimos 7 dias</p>
+          <div class="barras">
+            <div class="barra" style="--h:46%"><i></i><span>seg</span></div>
+            <div class="barra" style="--h:54%"><i></i><span>ter</span></div>
+            <div class="barra" style="--h:42%"><i></i><span>qua</span></div>
+            <div class="barra" style="--h:61%"><i></i><span>qui</span></div>
+            <div class="barra" style="--h:73%"><i></i><span>sex</span></div>
+            <div class="barra foco" style="--h:100%"><b class="mono">R$ 1.140</b><i></i><span>sáb</span></div>
+            <div class="barra" style="--h:34%"><i></i><span>dom</span></div>
+          </div>
+        </div>
+        <figcaption>Valores ilustrativos</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="claro" id="equipe">
+    <div class="wrap">
+      <h2>Cada um vê<br>o que precisa ver</h2>
+      <p class="lead">Há três níveis de acesso, e cada pessoa da equipe vê só o que faz parte do trabalho dela.</p>
+      <div class="niveis">
+        <article>
+          <svg class="i"><use href="#i-car"/></svg>
+          <h3>Funcionário</h3>
+          <p>Registra os carros que chegam, acompanha o pátio e avisa quando falta produto ou uma máquina dá problema.</p>
+        </article>
+        <article>
+          <svg class="i"><use href="#i-users"/></svg>
+          <h3>Sócio</h3>
+          <p>Faz o mesmo que o funcionário e também aplica desconto, conclui e recebe, lança despesas, ajusta preços e vê os painéis da sua loja.</p>
+        </article>
+        <article>
+          <svg class="i"><use href="#i-shield"/></svg>
+          <h3>Administrador</h3>
+          <p>Enxerga todas as lojas e o total geral, recebe todos os avisos, cuida dos acessos da equipe e consulta o histórico de alterações.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="confianca">
+    <div class="wrap confianca-grid">
+      <div><svg class="i"><use href="#i-shield"/></svg><b>Senha protegida</b><span>Depois de cinco senhas erradas, a conta trava por 15 minutos.</span></div>
+      <div><svg class="i"><use href="#i-history"/></svg><b>Cópia diária</b><span>O sistema faz sozinho uma cópia de todos os dados, todo dia.</span></div>
+      <div><svg class="i"><use href="#i-users"/></svg><b>Sem dados de cliente</b><span>O sistema guarda só o modelo e a placa do carro, sem CPF nem telefone do cliente.</span></div>
+      <div><svg class="i"><use href="#i-phone"/></svg><b>Todos no mesmo lugar</b><span>O que um registra, todo mundo da equipe vê no próprio celular.</span></div>
+    </div>
+  </section>
+
+  <section class="final escuro" id="comecar">
+    <div class="faixas" aria-hidden="true"></div>
+    <div class="wrap">
+      <h2>Menos caderno.<br>Mais carro brilhando</h2>
+      <p class="lead">O sistema já organiza o pátio de uma estética automotiva real. Se o da sua loja ainda roda no caderno, chame no WhatsApp para ver o sistema funcionando.</p>
+      <a class="btn btn-azul" href="https://wa.me/5587988128132" target="_blank" rel="noopener">Conversar no WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div>
+    <p>Desenvolvido por <a class="autor" href="https://www.opablosantanaa.com.br/" target="_blank" rel="noopener">@opablosantanaa</a></p>
+    <p class="rodape-sub">Pablo Santana, desenvolvedor</p>
+  </div>
+  <nav class="rodape-links" aria-label="Contato">
+    <a href="https://github.com/opablosantanaa" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://wa.me/5587988128132" target="_blank" rel="noopener">WhatsApp</a>
+    <span>© 2026</span>
+  </nav>
+</footer>
+
+</body>
+</html>

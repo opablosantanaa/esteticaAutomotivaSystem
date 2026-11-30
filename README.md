@@ -4,7 +4,7 @@ Um sistema feito para ser usado no celular, de pé, no pátio. Ele registra cada
 
 **Em uso real:** o sistema já roda no dia a dia de uma estética automotiva com duas lojas, onde a equipe registra os atendimentos e o dono acompanha os números pelo celular.
 
-A página de divulgação do sistema fica em [`site_web/`](site_web/). O código do sistema fica em outro repositório.
+A página de divulgação do sistema está no ar em **[esteticaautomotivasystem.pages.dev](https://esteticaautomotivasystem.pages.dev/)** (o código dela fica em [`site_web/`](site_web/)). O código do sistema fica em outro repositório.
 
 ## O que o sistema faz
 
